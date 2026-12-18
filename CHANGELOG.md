@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.42.0](https://github.com/inlinestudio/blade-lucide-icons/compare/v1.41.0...v1.42.0) (2026-12-16)
+
+
+### Features
+
+* **icons:** Update Lucide to https://github.com/lucide-icons/lucide/releases/tag/1.93.0 ([490a813](https://github.com/inlinestudio/blade-lucide-icons/commit/490a813757b644889ec14b34b9a95e40386b5ac0))
+
 ## [1.41.0](https://github.com/inlinestudio/blade-lucide-icons/compare/v1.40.0...v1.41.0) (2026-10-29)
 
 
